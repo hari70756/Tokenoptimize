@@ -1,7 +1,11 @@
-# Tokenoptimize
+tokenoptimise branch for developers
 
-tokenoptimise
+development ki ela add cheyali
 
-hi team how are you
+git add . /antey all
 
-branches -- main -- production
+git add folder_name or test.py /individual file pampali antey
+
+worked on login portal
+
+git push
