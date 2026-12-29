@@ -5,3 +5,5 @@ if chat_count <= 5:
     print("primary inbox")
 else:
     print("general inbox")    
+
+print(len(chats[0]))    
