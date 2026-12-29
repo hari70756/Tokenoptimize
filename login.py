@@ -3,10 +3,10 @@
 #check whether username and password are correct 
 saved_username = "Harikumar99"
 saved_password = "Test123"
-login_attempts = 5
+login_attempts = 2
 max_attempts = 5
 entered_username = "Harikumar99"
-entered_password = "Test123"
+entered_password = "Wrong123"
 
 if login_attempts >= max_attempts:
     print("wait for 30 minutes")
